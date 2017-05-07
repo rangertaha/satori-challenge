@@ -86,9 +86,9 @@ del o['13']
 
 channel = "air-traffic"
 endpoint = "wss://open-data.api.satori.com"
-appkey = "***"
+appkey = ""
 role = "air-traffic"
-secret = "***"
+secret = ""
 
 def main():
     with make_client(endpoint=endpoint, appkey=appkey) as client:
