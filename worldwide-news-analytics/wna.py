@@ -12,9 +12,9 @@ import satori.rtm.auth as auth
 redis_host = '127.0.0.1'
 channel = "worldwide-news-analysis"
 endpoint = "wss://open-data.api.satori.com"
-appkey = "***"
+appkey = ""
 role = "worldwide-news-analysis"
-secret = "***"
+secret = ""
 
 
 
