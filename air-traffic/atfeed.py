@@ -14,9 +14,9 @@ import satori.rtm.auth as auth
 
 channel = "air-traffic"
 endpoint = "wss://open-data.api.satori.com"
-appkey = "***"
+appkey = ""
 role = "air-traffic"
-secret = "***"
+secret = ""
 
 
 def get_data():
