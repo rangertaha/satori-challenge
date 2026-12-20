@@ -89,3 +89,12 @@ ENV/
 .ropeproject
 
 .idea/
+# plans and local notes
+plans/
+.claude/plans/
+PLAN.md
+*.plan.md
+docs/superpowers/
+
+# local editor config
+.idea/
